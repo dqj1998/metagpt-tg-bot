@@ -1,0 +1,30 @@
+llm:
+  api_type: "openai"
+  base_url: "https://openrouter.ai/api/v1"
+  api_key: "your_openrouter_api_key"
+  model: "anthropic/claude-sonnet-4.6"
+
+roles:
+  - role: "ProductManager"
+    llm:
+      api_type: "openai"
+      base_url: "https://openrouter.ai/api/v1"
+      api_key: "your_openrouter_api_key"
+      model: "anthropic/claude-sonnet-4.6"
+  - role: "Architect"
+    llm:
+      api_type: "openai"
+      base_url: "https://openrouter.ai/api/v1"
+      api_key: "your_openrouter_api_key"
+      model: "anthropic/claude-sonnet-4.6"
+  - role: "Engineer"
+    llm:
+      api_type: "openai"
+      base_url: "https://openrouter.ai/api/v1"
+      api_key: "your_openrouter_api_key"
+      model: "anthropic/claude-sonnet-4.6"
+
+repair_llm_output: true
+
+mermaid:
+  engine: "playwright"
